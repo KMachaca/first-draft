@@ -1,2 +1,2 @@
 console.log("Hello"); 
-console.log("function-one"); 
+console.log("function-one to merge"); 
