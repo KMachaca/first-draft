@@ -1,1 +1,1 @@
-console.log("Second change"); 
+console.log("Correct message"); 
